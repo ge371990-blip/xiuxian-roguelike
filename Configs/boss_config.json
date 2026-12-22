@@ -1,0 +1,66 @@
+{
+  "floor1": {
+    "name": "黑渊魔将", "hp": 800, "damage": 15, "move_speed": 3.0, "radius": 1.5,
+    "color": [0.8, 0.2, 0.8], "phase_thresholds": [0.7, 0.3],
+    "phase_transition_duration": 1.5, "phase2_attack_speed_mult": 1.2,
+    "phase3_move_speed_mult": 1.3, "phase3_cooldown_mult": 0.7,
+    "active_skills": ["charge", "spread_shot", "ring_shot"],
+    "skills": {
+      "charge": {"damage": 20, "windup": 0.8, "charge_speed": 14.0, "charge_distance": 8.0, "cooldown": 4.0, "output_window": 1.5},
+      "spread_shot": {"damage": 12, "windup": 0.6, "projectile_count": 5, "spread_deg": 60.0, "projectile_speed": 8.0, "cooldown": 3.5, "output_window": 1.5},
+      "ring_shot": {"damage": 10, "windup": 0.7, "projectile_count": 12, "projectile_speed": 6.0, "cooldown": 5.0, "output_window": 1.8}
+    }
+  },
+  "floor2": {
+    "name": "碧焰术士", "hp": 1400, "damage": 22, "move_speed": 3.0, "radius": 1.5,
+    "color": [0.2, 0.6, 0.9], "phase_thresholds": [0.7, 0.3],
+    "phase_transition_duration": 1.5, "phase2_attack_speed_mult": 1.2,
+    "phase3_move_speed_mult": 1.3, "phase3_cooldown_mult": 0.7,
+    "active_skills": ["charge", "spread_shot", "ring_shot", "delayed_aoe"],
+    "skills": {
+      "charge": {"damage": 25, "windup": 0.8, "charge_speed": 14.0, "charge_distance": 8.0, "cooldown": 4.0, "output_window": 1.5},
+      "spread_shot": {"damage": 15, "windup": 0.6, "projectile_count": 5, "spread_deg": 60.0, "projectile_speed": 8.0, "cooldown": 3.5, "output_window": 1.5},
+      "ring_shot": {"damage": 12, "windup": 0.7, "projectile_count": 12, "projectile_speed": 6.0, "cooldown": 5.0, "output_window": 1.8},
+      "delayed_aoe": {"damage": 20, "windup": 0.7, "aoe_count": 3, "aoe_delay": 1.0, "aoe_radius": 2.5, "cooldown": 5.0, "output_window": 1.5}
+    }
+  },
+  "floor3": {
+    "name": "炎狱领主", "hp": 2400, "damage": 33, "move_speed": 3.2, "radius": 1.6,
+    "color": [1.0, 0.5, 0.2], "phase_thresholds": [0.7, 0.3],
+    "phase_transition_duration": 1.5, "phase2_attack_speed_mult": 1.2,
+    "phase3_move_speed_mult": 1.3, "phase3_cooldown_mult": 0.7,
+    "active_skills": ["charge", "spread_shot", "ring_shot", "delayed_aoe"],
+    "skills": {
+      "charge": {"damage": 35, "windup": 0.8, "charge_speed": 15.0, "charge_distance": 9.0, "cooldown": 4.0, "output_window": 1.5},
+      "spread_shot": {"damage": 22, "windup": 0.6, "projectile_count": 7, "spread_deg": 80.0, "projectile_speed": 8.0, "cooldown": 3.5, "output_window": 1.5},
+      "ring_shot": {"damage": 18, "windup": 0.7, "projectile_count": 16, "projectile_speed": 6.5, "cooldown": 5.0, "output_window": 1.8},
+      "delayed_aoe": {"damage": 28, "windup": 0.7, "aoe_count": 4, "aoe_delay": 1.0, "aoe_radius": 2.8, "cooldown": 5.0, "output_window": 1.5}
+    }
+  },
+  "floor4": {
+    "name": "虚空吞噬者", "hp": 4200, "damage": 48, "move_speed": 3.2, "radius": 1.8,
+    "color": [0.9, 0.1, 0.1], "phase_thresholds": [0.7, 0.3],
+    "phase_transition_duration": 1.5, "phase2_attack_speed_mult": 1.2,
+    "phase3_move_speed_mult": 1.3, "phase3_cooldown_mult": 0.7,
+    "active_skills": ["charge", "spread_shot", "ring_shot", "delayed_aoe"],
+    "skills": {
+      "charge": {"damage": 50, "windup": 0.8, "charge_speed": 15.0, "charge_distance": 10.0, "cooldown": 4.0, "output_window": 1.5},
+      "spread_shot": {"damage": 32, "windup": 0.6, "projectile_count": 8, "spread_deg": 90.0, "projectile_speed": 9.0, "cooldown": 3.5, "output_window": 1.5},
+      "ring_shot": {"damage": 25, "windup": 0.7, "projectile_count": 18, "projectile_speed": 7.0, "cooldown": 5.0, "output_window": 1.8},
+      "delayed_aoe": {"damage": 40, "windup": 0.7, "aoe_count": 5, "aoe_delay": 1.0, "aoe_radius": 3.0, "cooldown": 5.0, "output_window": 1.5}
+    }
+  },
+  "floor5": {
+    "name": "无量天尊", "hp": 7000, "damage": 67, "move_speed": 3.5, "radius": 2.0,
+    "color": [1.0, 0.85, 0.2], "phase_thresholds": [0.7, 0.3],
+    "phase_transition_duration": 1.5, "phase2_attack_speed_mult": 1.2,
+    "phase3_move_speed_mult": 1.3, "phase3_cooldown_mult": 0.7,
+    "active_skills": ["charge", "spread_shot", "ring_shot", "delayed_aoe"],
+    "skills": {
+      "charge": {"damage": 70, "windup": 0.8, "charge_speed": 16.0, "charge_distance": 10.0, "cooldown": 4.0, "output_window": 1.5},
+      "spread_shot": {"damage": 45, "windup": 0.6, "projectile_count": 10, "spread_deg": 100.0, "projectile_speed": 9.0, "cooldown": 3.5, "output_window": 1.5},
+      "ring_shot": {"damage": 35, "windup": 0.7, "projectile_count": 20, "projectile_speed": 7.5, "cooldown": 5.0, "output_window": 1.8},
+      "delayed_aoe": {"damage": 55, "windup": 0.7, "aoe_count": 6, "aoe_delay": 1.0, "aoe_radius": 3.2, "cooldown": 5.0, "output_window": 1.5}
+    }
+  }
+}
