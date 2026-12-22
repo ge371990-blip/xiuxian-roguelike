@@ -1,4 +1,5 @@
 extends RefCounted
+class_name SfxPlayer
 
 static func play_at(key: String, _world_pos: Vector2, volume: float) -> void:
 	var tree := Engine.get_main_loop() as SceneTree
