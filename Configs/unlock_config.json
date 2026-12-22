@@ -1,0 +1,9 @@
+{
+  "characters": {"balanced": 0, "glasscannon": 150, "mobile": 200},
+  "weapons": {"sword": 0, "bow": 80, "hammer": 120, "staff": 150, "dualblade": 180},
+  "permanent_stats": {
+    "hp": {"base": 50, "growth": 1.5, "max_level": 10},
+    "atk": {"base": 80, "growth": 1.5, "max_level": 10},
+    "currency": {"base": 100, "growth": 1.5, "max_level": 10}
+  }
+}
