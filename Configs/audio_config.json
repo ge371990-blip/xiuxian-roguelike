@@ -1,0 +1,29 @@
+{
+  "default_bgm_volume": 0.7,
+  "default_sfx_volume": 0.8,
+  "sample_rate": 44100,
+  "sfx": {
+    "swing": {"freq": 220, "duration": 0.08, "vol": 0.6, "wave": "square"},
+    "hit": {"freq": 180, "duration": 0.06, "vol": 1.0, "wave": "sine"},
+    "crit": {"freq": 330, "duration": 0.12, "vol": 1.0, "wave": "sine"},
+    "dash": {"freq": 150, "duration": 0.10, "vol": 0.6, "wave": "saw"},
+    "skill": {"freq": 280, "duration": 0.15, "vol": 0.9, "wave": "sine"},
+    "door_open": {"freq": 400, "duration": 0.20, "vol": 0.8, "wave": "sine"},
+    "pickup": {"freq": 520, "duration": 0.08, "vol": 0.7, "wave": "sine"},
+    "purchase": {"freq": 600, "duration": 0.10, "vol": 0.8, "wave": "sine"},
+    "kill": {"freq": 100, "duration": 0.15, "vol": 1.0, "wave": "square"},
+    "death": {"freq": 80, "duration": 0.50, "vol": 1.0, "wave": "saw"},
+    "boss_phase": {"freq": 120, "duration": 0.40, "vol": 1.0, "wave": "saw"},
+    "level_up": {"chord": [262, 330, 392], "duration": 0.30, "vol": 0.9},
+    "player_hurt": {"freq": 140, "duration": 0.10, "vol": 1.0, "wave": "square"}
+  },
+  "bgm": {
+    "lobby": {"chord": [262, 330, 392, 523], "duration": 2.0, "vol": 0.35, "loop": true},
+    "battle": [
+      {"chord": [220, 277, 330], "duration": 2.0, "vol": 0.30, "loop": true},
+      {"chord": [196, 247, 294], "duration": 2.0, "vol": 0.30, "loop": true}
+    ],
+    "boss": {"chord": [147, 185, 220, 294], "duration": 1.5, "vol": 0.35, "loop": true},
+    "settle": {"chord": [196, 247, 294, 392], "duration": 2.5, "vol": 0.30, "loop": false}
+  }
+}
