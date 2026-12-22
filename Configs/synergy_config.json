@@ -1,0 +1,14 @@
+{
+  "synergies": [
+    {"id": "syn_fire_crit", "requires": ["blue_fire", "blue_crit_15"], "name": "烈焰暴击", "desc": "暴击必定引燃目标", "effect": {"fire_chance": 0.5}},
+    {"id": "syn_double_chain", "requires": ["purple_double", "gold_chain"], "name": "连锁双刃", "desc": "闪电可弹跳到第二个敌人", "effect": {"chain_bounce": 1}},
+    {"id": "syn_kill_skill_heal", "requires": ["blue_kill_heal", "purple_skill_heal"], "name": "生生不息", "desc": "每次回血额外+5", "effect": {"heal_bonus": 5}},
+    {"id": "syn_dash_immune", "requires": ["blue_dash_cd", "gold_dash_as"], "name": "残影", "desc": "冲刺后2s内无敌", "effect": {"dash_immune_duration": 2.0}},
+    {"id": "syn_atk_critdmg", "requires": ["white_atk_10", "white_critdmg_20"], "name": "破军", "desc": "暴击伤害额外+30%", "effect": {"crit_mult_bonus": 0.30}},
+    {"id": "syn_hp_lowhp", "requires": ["white_hp_15", "gold_low_hp"], "name": "不屈", "desc": "背水一战触发阈值提升到40%", "effect": {"low_hp_threshold_bonus": 0.10}},
+    {"id": "syn_pickup_ling", "requires": ["white_pickup_30", "white_ling_20"], "name": "聚宝", "desc": "灵石自动吸附到大范围", "effect": {"ling_auto_pickup": true}},
+    {"id": "syn_crit_triple", "requires": ["blue_crit_15", "gold_triple"], "name": "三重暴击", "desc": "3倍伤害概率提升到10%", "effect": {"triple_chance_bonus": 0.05}},
+    {"id": "syn_slow_fire", "requires": ["blue_slow", "blue_fire"], "name": "冰火两重天", "desc": "减速目标灼烧伤害翻倍", "effect": {"fire_damage_mult": 2.0}},
+    {"id": "syn_block_reduce", "requires": ["purple_block", "purple_hit_reduce"], "name": "金刚不坏", "desc": "格挡后无敌1s", "effect": {"block_immune_duration": 1.0}}
+  ]
+}
