@@ -1,0 +1,28 @@
+{
+  "items": [
+    {"id": "white_atk_10", "name": "攻击+10%", "rarity": "white", "desc": "攻击力+10%", "effect": {"damage_mult": 0.10}},
+    {"id": "white_move_8", "name": "移速+8%", "rarity": "white", "desc": "移动速度+8%", "effect": {"move_speed_mult": 0.08}},
+    {"id": "white_hp_15", "name": "生命+15", "rarity": "white", "desc": "最大生命+15", "effect": {"max_hp_bonus": 15}},
+    {"id": "white_pickup_30", "name": "拾取+30%", "rarity": "white", "desc": "拾取范围+30%", "effect": {"pickup_range_mult": 0.30}},
+    {"id": "white_as_8", "name": "攻速+8%", "rarity": "white", "desc": "攻击速度+8%", "effect": {"attack_speed_mult": 0.08}},
+    {"id": "white_critdmg_20", "name": "暴伤+20%", "rarity": "white", "desc": "暴击伤害+20%", "effect": {"crit_mult_bonus": 0.20}},
+    {"id": "white_ling_20", "name": "灵石+20%", "rarity": "white", "desc": "灵石获取+20%", "effect": {"ling_mult": 0.20}},
+    {"id": "white_exp_15", "name": "经验+15%", "rarity": "white", "desc": "经验获取+15%", "effect": {"exp_mult": 0.15}},
+    {"id": "blue_fire", "name": "火焰灼烧", "rarity": "blue", "desc": "普攻15%概率引燃，3秒12点", "effect": {"fire_chance": 0.15}},
+    {"id": "blue_kill_heal", "name": "击杀回血", "rarity": "blue", "desc": "击杀回3血", "effect": {"kill_heal": 3}},
+    {"id": "blue_dash_cd", "name": "冲刺冷缩", "rarity": "blue", "desc": "冲刺冷却-0.3s", "effect": {"dash_cd_reduction": 0.3}},
+    {"id": "blue_crit_15", "name": "暴击+15%", "rarity": "blue", "desc": "暴击率+15%", "effect": {"crit_chance_bonus": 0.15}},
+    {"id": "blue_skill_cd", "name": "技能冷缩", "rarity": "blue", "desc": "技能冷却-10%", "effect": {"skill_cd_reduction": 0.10}},
+    {"id": "blue_dash_iframe", "name": "冲刺无敌+", "rarity": "blue", "desc": "冲刺无敌+0.5s", "effect": {"dash_iframe_bonus": 0.5}},
+    {"id": "blue_kill_ling", "name": "击杀+灵石", "rarity": "blue", "desc": "每次击杀+1灵石", "effect": {"kill_ling_shi": 1}},
+    {"id": "blue_slow", "name": "减速", "rarity": "blue", "desc": "普攻10%概率减速2s", "effect": {"slow_chance": 0.10}},
+    {"id": "purple_double", "name": "二连击", "rarity": "purple", "desc": "普攻变为二连击（总伤×1.6）", "effect": {"double_strike": true}},
+    {"id": "purple_hit_reduce", "name": "受击减伤", "rarity": "purple", "desc": "受击后3s 20%减伤", "effect": {"hit_reduction": 0.20}},
+    {"id": "purple_skill_heal", "name": "技能回血", "rarity": "purple", "desc": "技能命中回5血", "effect": {"skill_heal": 5}},
+    {"id": "purple_block", "name": "格挡", "rarity": "purple", "desc": "每10s自动格挡一次攻击", "effect": {"block_interval": 10.0}},
+    {"id": "gold_chain", "name": "连锁闪电", "rarity": "gold", "desc": "普攻20%概率连锁闪电（50%伤害）", "effect": {"chain_chance": 0.20}},
+    {"id": "gold_dash_as", "name": "冲刺攻速", "rarity": "gold", "desc": "冲刺后2s攻速+40%", "effect": {"dash_as_buff": 0.40}},
+    {"id": "gold_low_hp", "name": "背水一战", "rarity": "gold", "desc": "生命<30%全属性+25%", "effect": {"low_hp_boost": 0.25}},
+    {"id": "gold_triple", "name": "三倍伤害", "rarity": "gold", "desc": "普攻5%概率3倍伤害", "effect": {"triple_chance": 0.05}}
+  ]
+}
