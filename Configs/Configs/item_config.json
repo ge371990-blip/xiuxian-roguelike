@@ -1,0 +1,22 @@
+{
+  "combat": [
+    {
+      "id": "combat_square_01",
+      "size": [16, 12],
+      "enemy_points": [[4, 3], [12, 3], [4, 9], [12, 9]],
+      "weight": 10
+    },
+    {
+      "id": "combat_cross_02",
+      "size": [14, 14],
+      "enemy_points": [[3, 3], [11, 3], [3, 11], [11, 11], [7, 7]],
+      "weight": 8
+    },
+    {
+      "id": "combat_long_03",
+      "size": [20, 10],
+      "enemy_points": [[4, 3], [10, 3], [16, 3], [4, 7], [10, 7], [16, 7]],
+      "weight": 6
+    }
+  ]
+}
