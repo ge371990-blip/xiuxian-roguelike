@@ -1,0 +1,22 @@
+{
+  "reroll_base_cost": 25,
+  "reroll_mult": 2.0,
+  "shop_item_price": 30,
+  "shop_hp_potion_price": 20,
+  "shop_random_price": 40,
+  "exp_base": 30,
+  "exp_growth": 1.5,
+  "exp_per_kill": 15,
+  "exp_per_room_clear": 30,
+  "level_up_attack_bonus": 0.05,
+  "level_up_hp_bonus": 10,
+  "level_up_cd_bonus": 0.04,
+  "level_cap_per_run": 15,
+  "item_cap": 12,
+  "ling_per_kill": 1,
+  "ling_per_room_clear": 10,
+  "soul_per_kill": 1,
+  "soul_per_floor": 50,
+  "soul_per_boss": 100,
+  "soul_clear_mult": 1.5
+}
