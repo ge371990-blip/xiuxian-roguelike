@@ -1,0 +1,9 @@
+{
+  "floors": [
+    {"floor": 1, "monster_hp": 30, "monster_damage": 10, "elite_hp": 120, "elite_damage": 15, "boss_hp": 800, "player_expected_dps": 25, "room_count": 6},
+    {"floor": 2, "monster_hp": 50, "monster_damage": 15, "elite_hp": 200, "elite_damage": 22, "boss_hp": 1400, "player_expected_dps": 45, "room_count": 8},
+    {"floor": 3, "monster_hp": 85, "monster_damage": 22, "elite_hp": 340, "elite_damage": 33, "boss_hp": 2400, "player_expected_dps": 80, "room_count": 10},
+    {"floor": 4, "monster_hp": 140, "monster_damage": 32, "elite_hp": 560, "elite_damage": 48, "boss_hp": 4200, "player_expected_dps": 140, "room_count": 12},
+    {"floor": 5, "monster_hp": 240, "monster_damage": 45, "elite_hp": 950, "elite_damage": 67, "boss_hp": 7000, "player_expected_dps": 250, "room_count": 14}
+  ]
+}
