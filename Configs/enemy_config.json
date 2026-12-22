@@ -1,0 +1,34 @@
+{
+  "melee": {
+    "name": "近战冲撞者",
+    "desc": "蓄力后直线冲撞，前摇 0.5s",
+    "hp": 30, "damage": 10, "move_speed": 3.0,
+    "attack_windup": 0.5, "charge_distance": 4.0, "charge_speed": 8.0,
+    "attack_cooldown": 2.0, "patrol_speed": 1.5,
+    "alert_reaction": 0.3, "hard_stagger": 0.3, "radius": 0.5
+  },
+  "ranged": {
+    "name": "远程射手",
+    "desc": "远距离弹道攻击，射程 7m",
+    "hp": 20, "damage": 8, "move_speed": 2.5,
+    "attack_windup": 0.5, "attack_range": 7.0, "bullet_speed": 6.0,
+    "attack_interval": 2.0, "patrol_speed": 1.2,
+    "alert_reaction": 0.3, "hard_stagger": 0.3, "radius": 0.5
+  },
+  "summoner": {
+    "name": "召唤师",
+    "desc": "每 5s 召唤 2 只小史莱姆",
+    "hp": 40, "damage": 0, "move_speed": 2.0,
+    "summon_windup": 0.6, "summon_interval": 5.0, "summon_count": 2,
+    "slime_hp": 10, "slime_damage": 5, "slime_move_speed": 3.5,
+    "patrol_speed": 1.0, "alert_reaction": 0.3, "hard_stagger": 0.3, "radius": 0.6
+  },
+  "bomber": {
+    "name": "自爆者",
+    "desc": "靠近 2m 后闪烁 0.8s 后爆炸",
+    "hp": 15, "damage": 20, "move_speed": 3.5,
+    "trigger_distance": 2.0, "fuse_duration": 0.8, "explosion_radius": 2.5,
+    "patrol_speed": 1.5, "alert_reaction": 0.3, "hard_stagger": 0.3, "radius": 0.4
+  },
+  "elite_multipliers": {"hp": 4.0, "damage": 1.5, "scale": 1.3}
+}
