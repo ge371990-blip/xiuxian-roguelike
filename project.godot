@@ -27,6 +27,11 @@ window/handheld/orientation=0
 
 pointing/emulate_touch_from_mouse=false
 
+[debug]
+
+gdscript/warnings/treat_warnings_as_errors=false
+
 [rendering]
 
+textures/vram_compression/import_etc2_astc=true
 textures/default_filters/use_nearest_mipmap_filter=false
